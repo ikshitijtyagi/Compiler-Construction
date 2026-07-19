@@ -1,10 +1,10 @@
 /*
- * @Author: leo4048111
+ * @Author: ikshitijtyagi
  * @Date: 2022-09-23 10:45:10
  * @LastEditTime: 2023-03-03 10:58:03
  * @LastEditors: ***
  * @Description:
- * @FilePath: \LameCC\src\Lexer.cpp
+ * @FilePath: \Compiler-Construction\src\Lexer.cpp
  */
 
 #include "lcc.hpp"

@@ -1,7 +1,7 @@
 # LameCC
 **A lame c compiler which implements a basic lexer, an LR(1) parser ,a recursive descent parser and LLVM IR generator.**
 ## Download this project
-`git clone --recurse-submodules https://github.com/leo4048111/LameCC`
+`git clone --recurse-submodules https://github.com/ikshitijtyagi/Compiler-Construction.git`
 ## Basic features
 + **Lexer &#9745;**
 + **LR(1) Parser &#9745;**

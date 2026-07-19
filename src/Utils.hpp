@@ -1,10 +1,10 @@
 /*
- * @Author: leo4048111
+ * @Author: ikshitijtyagi
  * @Date: 2023-01-13 18:24:14
  * @LastEditTime: 2023-03-03 11:01:29
  * @LastEditors: ***
  * @Description: 
- * @FilePath: \LameCC\src\Utils.hpp
+ * @FilePath: \Compiler-Construction\src\Utils.hpp
  */
 #pragma once
 
